@@ -465,7 +465,7 @@ header.nav{background:rgba(247,243,237,.88);backdrop-filter:blur(16px);border-bo
 
 /* hero */
 .hero-split{background:var(--cream)}
-@media(min-width:901px){.hero-split{grid-template-columns:1fr 1fr}}
+@media(min-width:901px){.hero-split{grid-template-columns:60% 40%}}
 .hero-split .hs-copy{
   max-width:680px;padding:112px 52px 116px max(24px, calc((100vw - 1160px)/2 + 32px));
 }
