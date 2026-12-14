@@ -71,7 +71,7 @@
     <span>Instant download</span>
     <span>28-page guide + 9-page workbook</span>
     <span>US Letter &amp; A4 included</span>
-    <span>7-day refund policy</span>
+    <span>14-day refund policy</span>
   </div>
 </div>
 
@@ -289,9 +289,12 @@
         </p>
         <p class="micro">One email, the PDF, and an occasional note when there's something worth reading. Unsubscribe in one click.</p>
       </div>
-      <form class="free-form" name="hiding-guide" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
-        <input type="hidden" name="form-name" value="hiding-guide" />
-        <p hidden><label>Don't fill this out: <input name="bot-field" /></label></p>
+      <form class="free-form" method="POST" action="https://formsubmit.co/admin@pawfully.homes">
+        <input type="hidden" name="_subject" value="Pawfully — free hiding guide request" />
+        <input type="hidden" name="_next" value="https://pawfully.homes/thank-you.html" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <p hidden><label>Don't fill this out: <input name="_honey" /></label></p>
         <label for="email-hero">Your email</label>
         <input id="email-hero" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
         <button class="btn btn-clay" type="submit">Send me the free guide</button>
@@ -313,7 +316,7 @@
           <li><span>Workbook, printable</span><b>9 pages · Letter &amp; A4</b></li>
           <li><span>Workbook, fillable</span><b>9 pages · 212 fields</b></li>
           <li><span>Start here</span><b>1-page orientation PDF</b></li>
-          <li><span>Refunds</span><b>7 days, no questions</b></li>
+          <li><span>Refunds</span><b>14 days, no questions</b></li>
         </ul>
       </div>
       <div class="price-actions">
@@ -357,7 +360,7 @@
     </details>
     <details>
       <summary>Can I get a refund?</summary>
-      <p>Yes. Email within 7 days of purchase and we refund it, no interrogation. Details on the <a href="/refund.html" style="color:var(--clay)">refund page</a>.</p>
+      <p>Yes. Email within 14 days of purchase and we refund it, no interrogation. Details on the <a href="/refund.html" style="color:var(--clay)">refund page</a>.</p>
     </details>
   </div>
 </section>
@@ -403,7 +406,7 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  // 收款接上后，把下面这行改成结账链接（例如 Creem 的 buy 链接），全站按钮会自动指过去
+
   var CHECKOUT_URL = "https://www.creem.io/product/prod_5F5klgcorPb336s9Dd1BtF";
 
   var btns = document.querySelectorAll('.buy-link, #checkout-btn');
