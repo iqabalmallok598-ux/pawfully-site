@@ -33,9 +33,12 @@
         the three questions that actually matter, how long hiding is normal, and the signs
         that mean it isn't stress at all.
       </p>
-      <form class="free-form" name="hiding-guide" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" style="max-width:420px">
-        <input type="hidden" name="form-name" value="hiding-guide" />
-        <p hidden><label>Don't fill this out: <input name="bot-field" /></label></p>
+      <form class="free-form" method="POST" action="https://formsubmit.co/admin@pawfully.homes" style="max-width:420px">
+        <input type="hidden" name="_subject" value="Pawfully — free hiding guide request" />
+        <input type="hidden" name="_next" value="https://pawfully.homes/thank-you.html" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <p hidden><label>Don't fill this out: <input name="_honey" /></label></p>
         <label for="email" style="color:var(--ink-faint)">Your email</label>
         <input id="email" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
         <button class="btn btn-clay" type="submit">Send me the guide</button>
@@ -131,22 +134,11 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-  var form = document.querySelector('form[name="hiding-guide"]');
+  var form = document.querySelector('form.free-form');
   var status = document.getElementById('form-status');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var data = new URLSearchParams(new FormData(form)).toString();
+  if (form && status) {
+    form.addEventListener('submit', function () {
       status.textContent = 'Sending…';
-      fetch('/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: data
-      }).then(function () {
-        window.location.href = '/thank-you.html';
-      }).catch(function () {
-        status.textContent = 'Something went wrong. Email admin@pawfully.homes and we will send it by hand.';
-      });
     });
   }
 </script>
