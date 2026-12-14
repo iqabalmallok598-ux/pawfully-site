@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About Pawfully — who writes these guides</title>
+<meta name="description" content="Pawfully is a small independent publisher of practical cat care guides. Here is how the guides are made, what they are based on, and what they are not." />
+<link rel="canonical" href="https://pawfully.homes/about.html" />
+<link rel="icon" href="/img/01-logo.png" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Paw<span>fully</span></a>
+    <nav class="nav-links sans">
+      <a href="/#inside">The guide</a>
+      <a href="/free/">Free guide</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta buy-link" href="/#buy">Get the guide — $9.99</a>
+  </div>
+</header>
+
+<section>
+  <div class="prose">
+    <a class="back" href="/">← Pawfully</a>
+    <h1>About Pawfully</h1>
+    <p class="meta">A small, independent publisher of practical cat care guides.</p>
+
+    <h2>Why this exists</h2>
+    <p>
+      Most cat advice online is written for search engines, not for the person standing in a dark hallway
+      at 1 a.m. wondering whether hiding is normal. Pawfully exists to make the short version: what to do
+      in the next hour, what to prepare, what not to do, and when to stop reading and call a vet.
+    </p>
+
+    <h2>Who writes them</h2>
+    <p>
+      I'm a cat owner, not a veterinarian. I read the published clinical guidelines — AAFP, ISFM,
+      Cornell's Feline Health Center — and turn the parts that matter to owners into plain English,
+      with the timing attached: hours and days, not "promptly" and "if concerned".
+    </p>
+    <p>
+      That's a deliberate trade. A vet-written guide is more authoritative and usually harder to read.
+      This one is easier to use, and honest about its limits.
+    </p>
+
+    <h2>What the guides are not</h2>
+    <p>
+      They are not veterinary advice, they have not been reviewed or endorsed by a veterinarian, and they
+      will not diagnose your cat. Every guide says the same thing on page one: if your cat is straining in
+      the litter box, breathing with her mouth open, or has refused food for 24 hours, contact your vet or
+      an emergency clinic instead of reading further.
+    </p>
+
+    <h2>How they're made</h2>
+    <p>
+      Written and laid out in-house, exported to PDF in both US Letter and A4 so nothing prints cut off,
+      and revised when the guidance changes. If a guide is updated, everyone who bought it gets the new
+      version by email, free.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions, corrections, or a file that won't download:
+      <a href="mailto:admin@pawfully.homes" style="color:var(--clay)">admin@pawfully.homes</a>.
+      A person answers, usually within a day.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand">Paw<span style="color:var(--clay)">fully</span></div>
+      <p class="copyright">© <span id="year">2026</span> Pawfully. All rights reserved.</p>
+    </div>
+    <div class="foot-links">
+      <a href="/">The guide</a>
+      <a href="/free/">Free guide</a>
+      <a href="mailto:admin@pawfully.homes">Contact</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/refund.html">Refunds</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('.buy-link').forEach(function(a){ a.href = '/#buy'; });
+</script>
+</body>
+</html>
