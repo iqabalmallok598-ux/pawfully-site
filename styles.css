@@ -339,7 +339,7 @@ html,body{overflow-x:hidden}
 
 /* ---------- split hero (brand theme) ---------- */
 .hero-split{
-  display:grid;grid-template-columns:1fr 1fr;align-items:stretch;
+  display:grid;grid-template-columns:60% 40%;align-items:stretch;
   min-height:560px;background:var(--cream);
 }
 .hs-copy{
@@ -392,7 +392,7 @@ html,body{overflow-x:hidden}
 
 /* ---------- hero split · final overrides ---------- */
 .hero-split{
-  display:grid;grid-template-columns:1fr 1fr;align-items:stretch;
+  display:grid;grid-template-columns:60% 40%;align-items:stretch;
   min-height:0;padding:0;position:relative;overflow:visible;background:var(--cream);
 }
 .hero-split .hs-copy{
