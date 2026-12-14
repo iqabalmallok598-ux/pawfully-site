@@ -13,6 +13,11 @@
 <link rel="canonical" href="https://pawfully.homes/" />
 <link rel="icon" href="/img/01-logo.png" />
 <link rel="stylesheet" href="/styles.css" />
+<style>
+  .look-grid{display:grid;grid-template-columns:1fr;gap:34px 30px;margin-top:4px}
+  @media(min-width:760px){.look-grid{grid-template-columns:1fr 1fr}}
+  .look-grid figure img{border-radius:10px;box-shadow:0 12px 30px rgba(20,17,14,.1)}
+</style>
 </head>
 <body>
 
@@ -85,12 +90,12 @@
       Same pages, same page numbers. If it doesn't look useful to you, don't buy it.
     </p>
     <figure style="margin:0 0 32px">
-      <img src="/img/look/scene-desk.jpg" alt="Page 3 of the guide, printed and lying on a wooden desk" loading="lazy" style="width:100%;display:block;border-radius:12px;box-shadow:0 20px 50px rgba(20,17,14,.14)" />
+      <img src="/img/look/scene-desk.jpg" alt="Page 3 of the guide, printed and lying on a wooden desk" style="width:100%;display:block;border-radius:12px;box-shadow:0 20px 50px rgba(20,17,14,.14)" />
       <figcaption class="sans" style="margin-top:12px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,17,14,.5)">Page 3 · The 60-second check, on paper</figcaption>
     </figure>
-    <div class="look-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px 28px">
+    <div class="look-grid">
       <figure style="margin:0">
-        <img src="/img/look/scene-ipad.jpg" alt="The 60-second check page open on a tablet" loading="lazy" style="width:100%;display:block;border-radius:10px" />
+        <img style="width:100%;display:block;height:auto" src="/img/look/scene-ipad.jpg" alt="The 60-second check page open on a tablet" style="width:100%;display:block;border-radius:10px" />
         <figcaption style="margin-top:14px">
           <span class="sans" style="display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5px">Page 3</span>
           <span style="font-size:17px">The 60-second check, on a tablet</span>
@@ -98,7 +103,7 @@
         </figcaption>
       </figure>
       <figure style="margin:0">
-        <img src="/img/look/scene-fill.jpg" alt="The weekly behaviour review worksheet being filled in by hand" loading="lazy" style="width:100%;display:block;border-radius:10px" />
+        <img style="width:100%;display:block;height:auto" src="/img/look/scene-fill.jpg" alt="The weekly behaviour review worksheet being filled in by hand" style="width:100%;display:block;border-radius:10px" />
         <figcaption style="margin-top:14px">
           <span class="sans" style="display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5px">Workbook</span>
           <span style="font-size:17px">Weekly review, filled in with a pen</span>
@@ -106,7 +111,7 @@
         </figcaption>
       </figure>
       <figure style="margin:0">
-        <img src="/img/look/scene-fridge.jpg" alt="The 7-day calm home plan taped to a fridge door" loading="lazy" style="width:100%;display:block;border-radius:10px" />
+        <img style="width:100%;display:block;height:auto" src="/img/look/scene-fridge.jpg" alt="The 7-day calm home plan taped to a fridge door" style="width:100%;display:block;border-radius:10px" />
         <figcaption style="margin-top:14px">
           <span class="sans" style="display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5px">Page 23</span>
           <span style="font-size:17px">The 7-day plan, on the fridge</span>
@@ -114,7 +119,7 @@
         </figcaption>
       </figure>
       <figure style="margin:0">
-        <img src="/img/look/scene-clipboard.jpg" alt="The cat profile page on a clipboard resting on a sofa arm" loading="lazy" style="width:100%;display:block;border-radius:10px" />
+        <img style="width:100%;display:block;height:auto" src="/img/look/scene-clipboard.jpg" alt="The cat profile page on a clipboard resting on a sofa arm" style="width:100%;display:block;border-radius:10px" />
         <figcaption style="margin-top:14px">
           <span class="sans" style="display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5px">Page 5</span>
           <span style="font-size:17px">The cat profile, on a clipboard</span>
