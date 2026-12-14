@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Why Is My Cat Hiding? — Free 5-Page Guide | Pawfully</title>
+<meta name="description" content="A free 5-page guide to the first hour your cat hides: the three questions that matter, how long hiding is normal, and the signs it isn't stress at all." />
+<link rel="canonical" href="https://pawfully.homes/free/" />
+<link rel="icon" href="/img/01-logo.png" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">Paw<span>fully</span></a>
+    <nav class="nav-links sans">
+      <a href="/#inside">The full guide</a>
+      <a href="/#who">Who it's for</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="/">See the full guide</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow sans">Free · 3 pages · US Letter &amp; A4</p>
+      <h1>Why is my cat <em>hiding</em>?</h1>
+      <p class="lede">
+        She's under the bed and she won't come out. Here's the free guide to the first hour —
+        the three questions that actually matter, how long hiding is normal, and the signs
+        that mean it isn't stress at all.
+      </p>
+      <form class="free-form" name="hiding-guide" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" style="max-width:420px">
+        <input type="hidden" name="form-name" value="hiding-guide" />
+        <p hidden><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <label for="email" style="color:var(--ink-faint)">Your email</label>
+        <input id="email" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
+        <button class="btn btn-clay" type="submit">Send me the guide</button>
+        <p class="micro" id="form-status" style="margin-top:4px">One email and the PDF. Unsubscribe in one click — no drip campaign, no upsell sequence.</p>
+      </form>
+    </div>
+    <div class="book-stage">
+      <div class="book">
+        <img src="/img/04-inside.jpg" alt="A page from the Pawfully cat stress guide" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Written for the first hour</span>
+    <span>Sourced from AAFP / ISFM guidance</span>
+    <span>No card, no signup wall</span>
+    <span>Print it and keep it</span>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>What's in the five pages</h2>
+    <p class="sub">Short, specific, and honest about what a PDF can't do.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="num sans">01</span>
+        <h3>The three questions</h3>
+        <p>Breathing, litter box, food. If any of them is wrong, you're not dealing with stress — you're dealing with a vet visit today. This is the page to read first.</p>
+      </div>
+      <div class="card">
+        <span class="num sans">02</span>
+        <h3>How long hiding is normal</h3>
+        <p>After a move, after visitors, after a scare: the actual windows, in hours and days, instead of "give her time".</p>
+      </div>
+      <div class="card">
+        <span class="num sans">03</span>
+        <h3>What makes it worse</h3>
+        <p>Dragging her out, crowding the hiding spot, moving the food next to it. The five kind-hearted things that turn two days into two weeks.</p>
+      </div>
+      <div class="card">
+        <span class="num sans">04</span>
+        <h3>When it isn't stress</h3>
+        <p>Pain, dental disease, thyroid, urinary problems and hearing loss all look like "she's hiding more". The patterns worth writing down before you call.</p>
+      </div>
+      <div class="card">
+        <span class="num sans">05</span>
+        <h3>The safe-room setup</h3>
+        <p>What goes in the room, where the box goes, and how to let her come out on her own schedule — the same method the full guide builds on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="panel">
+      <h3>After the free guide</h3>
+      <p>
+        The five pages cover hiding in the first 24 hours. The full <em>Cat Stress Survival Guide</em>
+        covers everything after that — appetite strikes, litter box changes, noise and visitors,
+        moving house, introducing a second cat — plus a 7-day plan and a printable workbook.
+      </p>
+      <p><a href="/" style="color:var(--clay)">See what's in the full guide →</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand">Paw<span style="color:var(--clay)">fully</span></div>
+      <p class="copyright">© <span id="year">2026</span> Pawfully. All rights reserved.</p>
+    </div>
+    <div class="foot-links">
+      <a href="/about.html">About</a>
+      <a href="mailto:admin@pawfully.homes">Contact</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/refund.html">Refunds</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="disclaimer">
+      General care information for pet cats, not veterinary advice. If your cat is straining in the litter box,
+      breathing with an open mouth, or has refused food for 24 hours, contact your vet or an emergency clinic now.
+    </p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  var form = document.querySelector('form[name="hiding-guide"]');
+  var status = document.getElementById('form-status');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var data = new URLSearchParams(new FormData(form)).toString();
+      status.textContent = 'Sending…';
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: data
+      }).then(function () {
+        window.location.href = '/thank-you.html';
+      }).catch(function () {
+        status.textContent = 'Something went wrong. Email admin@pawfully.homes and we will send it by hand.';
+      });
+    });
+  }
+</script>
+</body>
+</html>
