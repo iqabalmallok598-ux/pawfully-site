@@ -139,7 +139,20 @@
   var status = document.getElementById('form-status');
   if (form && status) {
     form.addEventListener('submit', function () {
-      status.textContent = 'Sending…';
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn && !btn.disabled) {
+        btn.dataset.label = btn.textContent;
+        btn.textContent = 'Sending…';
+        btn.disabled = true;
+        btn.style.opacity = '0.55';
+        btn.style.cursor = 'wait';
+      }
+      status.textContent = 'Sending — this takes a few seconds.';
+      setTimeout(function () {
+        if (form && form.isConnected) {
+          status.innerHTML = 'Still sending. You can also open your download page directly: <a href="/thank-you.html" style="color:var(--clay)">your guide →</a>';
+        }
+      }, 12000);
     });
   }
 </script>
