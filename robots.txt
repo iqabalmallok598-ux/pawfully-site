@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /thank-you.html
+Disallow: /downloads/
 
 Sitemap: https://pawfully.homes/sitemap.xml
